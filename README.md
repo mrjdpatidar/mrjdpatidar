@@ -2,7 +2,7 @@
 
 ### Software Developer | Shopify Expert | Founder of Drunall Technologies
 
-I'm a software developer with **11+ years of experience** building websites, eCommerce stores, and custom software solutions for businesses.
+I'm a software developer with **12+ years of experience** building websites, eCommerce stores, and custom software solutions for businesses.
 
 I started my career as a developer in 2015, became a co-founder of an IT company in 2019, and started my own IT company, **[Drunall Technologies](https://www.drunall.com/)**, in 2026.
 
